@@ -19,6 +19,7 @@ class MerakiClient:
                     suppress_logging=True,
                     maximum_retries=3,
                     wait_on_rate_limit=True,
+                    caller="MerakiMiles-MCP-Server"
                 )
                 logger.info("Meraki Dashboard API client initialized")
             except Exception as e:
